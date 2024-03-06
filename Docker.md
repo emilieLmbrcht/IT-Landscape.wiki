@@ -1,4 +1,5 @@
 # Inleiding tot Docker
+![](https://axxius.nl/wp-content/uploads/2018/09/docker-logo.png)
 ## Korte uitleg over wat Docker is en waarom het wordt gebruikt
 * Docker helpt ontwikkelaars om applicaties overal te bouwen, te delen, uit te voeren en te verifiëren - zonder vervelende configuratie of beheer van de omgeving.
 
@@ -69,7 +70,7 @@ Dit commando wordt gebruikt om een commando uit te voeren in een draaiende conta
 `docker-compose`
 Deze opdracht wordt gebruikt om Docker-toepassingen met meerdere containers te beheren.
 
-
+Meerdere commando's: [Docker](https://docs.docker.com/reference/cli/docker/)
 
 
 
