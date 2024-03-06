@@ -1,3 +1,4 @@
+![Docker](https://www.google.com/search?sca_esv=9fc63cc73e9e59b8&q=docker&tbm=isch&source=lnms&sa=X&ved=2ahUKEwi1qrSVhOCEAxXEdaQEHUvsDD4Q0pQJegQIFxAB&biw=1278&bih=1269&dpr=1.5#imgrc=eJWKdKQbAHJXiM)
 # Inleiding tot Docker
 ## Korte uitleg over wat Docker is en waarom het wordt gebruikt
 * Docker helpt ontwikkelaars om applicaties overal te bouwen, te delen, uit te voeren en te verifiëren - zonder vervelende configuratie of beheer van de omgeving.
