@@ -19,9 +19,20 @@
 
 
 # Installatie-instructies
+## Windows
+https://docs.docker.com/desktop/install/windows-install/
+https://medium.com/@prasadaniroodh/set-up-docker-on-your-windows-install-docker-on-windows-and-configure-it-as-a-docker-host-a70f6179067f
 
+## macOS
+https://docs.docker.com/desktop/install/mac-install/
+https://www.cprime.com/resources/blog/docker-for-mac-with-homebrew-a-step-by-step-tutorial/
+
+##Linux
+https://docs.docker.com/desktop/install/linux-install/
 
 # Basiscommando's
+### Docker run
+
 
 # Dockerfile
 
