@@ -31,7 +31,9 @@ https://www.cprime.com/resources/blog/docker-for-mac-with-homebrew-a-step-by-ste
 https://docs.docker.com/desktop/install/linux-install/
 
 # Basiscommando's
-### Docker run
+*** Docker run**
+This command is used to start a new Docker container from an image.
+
 
 
 # Dockerfile
