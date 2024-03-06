@@ -40,7 +40,8 @@ https://docs.docker.com/desktop/install/linux-install/
 ## Problemen bij het installatieproces? Hier zijn enkele bronnen:
 * [Docker Documentatie](https://docs.docker.com/)
 * [Docker Forums](https://docs.docker.com/)
-GitHub Issues -
+* [Stack Overflow](https://stackoverflow.com/questions/tagged/docker)
+[SubReddit](https://www.reddit.com/r/docker/)
 
 
 
