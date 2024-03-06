@@ -27,6 +27,8 @@
 4. Volg dan het installatieproces om het installatieprogramma toe te staan en wacht tot het proces klaar is.
 5. Klik na voltooiing van het installatieproces op Sluiten en start opnieuw op.
 
+[Set up Docker on your Windows: Install Docker on Windows and configure it as a Docker host.](https://medium.com/@prasadaniroodh/set-up-docker-on-your-windows-install-docker-on-windows-and-configure-it-as-a-docker-host-a70f6179067f)
+
 
 
 
