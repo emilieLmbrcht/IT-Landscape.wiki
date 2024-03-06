@@ -28,8 +28,7 @@
 5. Klik na voltooiing van het installatieproces op Sluiten en start opnieuw op.
 
 
-https://docs.docker.com/desktop/install/windows-install/
-https://medium.com/@prasadaniroodh/set-up-docker-on-your-windows-install-docker-on-windows-and-configure-it-as-a-docker-host-a70f6179067f
+
 
 ## macOS
 https://docs.docker.com/desktop/install/mac-install/
@@ -38,27 +37,32 @@ https://www.cprime.com/resources/blog/docker-for-mac-with-homebrew-a-step-by-ste
 ## Linux
 https://docs.docker.com/desktop/install/linux-install/
 
+## Problemen bij het installatieproces? Hier zijn enkele bronnen:
+* Docker Documentatie - https://docs.docker.com/
+* Docker Forums - https://docs.docker.com/
+
+
 
 # Basiscommando's
-### docker run
+`docker run`
 Dit commando wordt gebruikt om een nieuwe Docker-container te starten vanaf een image.
 
-### docker ps
+`docker ps`
 Dit commando wordt gebruikt om een lijst te maken van alle draaiende Docker-containers.
 
-### docker build
+`docker build`
 Dit commando bouwt Docker-images van een Dockerfile en een "context".
 
-### docker images
+`docker images`
 Dit commando wordt gebruikt om een lijst te maken van alle Docker-images die momenteel beschikbaar zijn op je systeem.
 
-### docker build
+`docker build`
 Dit commando wordt gebruikt om een Docker image te downloaden van een register.
 
-### docker exec
+`docker exec`
 Dit commando wordt gebruikt om een commando uit te voeren in een draaiende container.
 
-### docker-compose
+`docker-compose`
 Deze opdracht wordt gebruikt om Docker-toepassingen met meerdere containers te beheren.
 
 
