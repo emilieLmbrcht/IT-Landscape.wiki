@@ -1,4 +1,3 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Faxxius.nl%2Fkennisbank%2Fautomation-software-tools%2Fdocker%2F&psig=AOvVaw1QkvACtkEk3TwpvBe1KZON&ust=1709828101420000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCLjMmJeE4IQDFQAAAAAdAAAAABAD)
 # Inleiding tot Docker
 ## Korte uitleg over wat Docker is en waarom het wordt gebruikt
 * Docker helpt ontwikkelaars om applicaties overal te bouwen, te delen, uit te voeren en te verifiëren - zonder vervelende configuratie of beheer van de omgeving.
