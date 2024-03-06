@@ -18,6 +18,7 @@
 * Docker Hub is een containerregister gebouwd voor ontwikkelaars en open source medewerkers om hun container images te vinden, te gebruiken en te delen.
 
 
+
 # Installatie-instructies
 ## Windows
 https://docs.docker.com/desktop/install/windows-install/
@@ -30,9 +31,31 @@ https://www.cprime.com/resources/blog/docker-for-mac-with-homebrew-a-step-by-ste
 ##Linux
 https://docs.docker.com/desktop/install/linux-install/
 
+
 # Basiscommando's
 **Docker run**
-This command is used to start a new Docker container from an image.
+Dit commando wordt gebruikt om een nieuwe Docker-container te starten vanaf een image.
+
+**docker ps**
+Dit commando wordt gebruikt om een lijst te maken van alle draaiende Docker-containers.
+
+**docker build**
+Dit commando bouwt Docker-images van een Dockerfile en een "context".
+
+**docker images**
+Dit commando wordt gebruikt om een lijst te maken van alle Docker-images die momenteel beschikbaar zijn op je systeem.
+
+**docker build**
+Dit commando wordt gebruikt om een Docker image te downloaden van een register.
+
+**docker exec**
+Dit commando wordt gebruikt om een commando uit te voeren in een draaiende container.
+
+**docker-compose**
+Deze opdracht wordt gebruikt om Docker-toepassingen met meerdere containers te beheren.
+
+
+
 
 
 
