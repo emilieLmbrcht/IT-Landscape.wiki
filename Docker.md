@@ -38,8 +38,9 @@ https://www.cprime.com/resources/blog/docker-for-mac-with-homebrew-a-step-by-ste
 https://docs.docker.com/desktop/install/linux-install/
 
 ## Problemen bij het installatieproces? Hier zijn enkele bronnen:
-* Docker Documentatie - https://docs.docker.com/
-* Docker Forums - https://docs.docker.com/
+* [Docker Documentatie](https://docs.docker.com/)
+* [Docker Forums](https://docs.docker.com/)
+GitHub Issues -
 
 
 
