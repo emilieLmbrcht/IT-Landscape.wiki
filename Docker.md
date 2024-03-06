@@ -1,7 +1,12 @@
 # Docker
 ## Inleiding tot Docker
 ### Korte uitleg over wat Docker is en waarom het wordt gebruikt
-Docker is een open-source platform dat is ontworpen om het bowuen, delen en uitvoeren van containers
+* Een Docker-container is een gestandaardiseerd verpakkingsformaat voor applicaties, waardoor ze snel en betrouwbaar kunnen draaien in diverse computeromgevingen.
+
+
+
+
+
 
 
 ## Installatie-instructies
