@@ -1,7 +1,7 @@
 # Docker
 ## Inleiding tot Docker
 ### Korte uitleg over wat Docker is en waarom het wordt gebruikt
-* Een Docker-container is een gestandaardiseerd verpakkingsformaat voor applicaties, waardoor ze snel en betrouwbaar kunnen draaien in diverse computeromgevingen.
+* Docker helpt ontwikkelaars om applicaties overal te bouwen, te delen, uit te voeren en te verifiëren - zonder vervelende configuratie of beheer van de omgeving.
 
 ### Belangrijkste concepten van Docker, zoals containers, images, Dockerfile en Docker Hub.
 
