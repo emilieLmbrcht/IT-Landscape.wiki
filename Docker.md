@@ -63,8 +63,8 @@ Dit commando bouwt Docker-images van een Dockerfile en een "context".
 `docker images`
 Dit commando wordt gebruikt om een lijst te maken van alle Docker-images die momenteel beschikbaar zijn op je systeem.
 
-`docker build`
-Dit commando wordt gebruikt om een Docker image te downloaden van een register.
+`docker volume`
+Een Docker volume is een onafhankelijk bestandssysteem dat volledig wordt beheerd door Docker en bestaat als een normaal bestand of map op de host, waar gegevens worden bewaard.
 
 `docker exec`
 Dit commando wordt gebruikt om een commando uit te voeren in een draaiende container.
