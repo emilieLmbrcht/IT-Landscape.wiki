@@ -150,6 +150,12 @@ docker-compose up --build
 docker-compose down
 ```
 
+# Interessante Video's
+* [Docker in 100 Seconds](https://www.youtube.com/watch?v=Gjnup-PuquQ)
+* [What is Docker in 5 minutes](https://www.youtube.com/watch?v=_dfLOzuIg2o)
+* [Docker Crash Course for Absolute Beginners [NEW]](https://www.youtube.com/watch?v=pg19Z8LL06w)
+
+
 
 
 
