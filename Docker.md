@@ -84,7 +84,7 @@ Dockerfiles zijn eigenlijk gewoon tekstbestanden waarin staat wat de Docker-soft
 ## Het containerafbeelding van de app bouwen
 * Om de applicatie te bouwen, moeten we een Dockerfile gebruiken. Een Dockerfile is eenvoudigweg een tekstgebaseerd script met instructies dat wordt gebruikt om een container image te maken. Als je al eerder Dockerfiles hebt gemaakt, zie je misschien een paar foutjes in de Dockerfile hieronder. Maar maak je geen zorgen! We zullen ze bespreken.
 
-1. Create a file named Dockerfile in the same folder as the file package.json with the following contents.
+1. Maak een bestand aan met de naam Dockerfile in dezelfde map als het bestand package.json met de volgende inhoud.
 ```
 FROM node:18-alpine
 WORKDIR /app
