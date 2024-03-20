@@ -1,3 +1,2 @@
 # WordPress
-
-WordPress is een content management systeem (CMS).
+* WordPress is een content management systeem (CMS).
