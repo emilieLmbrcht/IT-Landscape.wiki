@@ -9,6 +9,9 @@
 
 `docker compose up`
 
+## WordPress is geïnstalleerd
+Vervolgens kan je gebruik maken 
+
 
 ## Ik heb voor het opstarten van mijn WordPress via Docker een YouTube tutorial gevolgd.
 https://www.youtube.com/watch?v=gEceSAJI_3s
