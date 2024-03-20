@@ -1,1 +1,3 @@
-# Inleiding tot jouw gekozen CMS
+# WordPress
+
+WordPress is een content management systeem (CMS).
