@@ -24,6 +24,15 @@ Deze plugin dient voor het bouwen van websites
 
 <img width="1909" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/411ff417-c250-4d3f-9fd2-7d76a6b93622">
 
+### Nu is het aan jou! Bewerk de template.
+
+<img width="1917" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/c92cfdce-cf33-41d0-9dd1-2df03dc195d1">
+
+### Mijn eindresultaat
+
+<img width="1903" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/d7a6cd6c-b746-4a87-a931-f409f42020c1">
+
+
 
 
 
