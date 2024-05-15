@@ -60,7 +60,7 @@ Dit commando wordt gebruikt om een lijst te maken van alle draaiende Docker-cont
 `docker build`
 Dit commando bouwt Docker-images van een Dockerfile en een "context".
 
-`docker build`
+`docker pull`
 Dit commando haalt een image van Docker Hub.
 
 `docker stop`
