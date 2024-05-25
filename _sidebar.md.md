@@ -1,3 +1,17 @@
 ### IT-Landscape - Emilie Lambrecht
 
-[Home](Home)
+- [Home](Home)
+- [Introductie](Introductie)
+  - [Projectoverzicht](Projectoverzicht)
+  - [Doelen](Doelen)
+- [Installatie](Installatie)
+  - [Vereisten](Vereisten)
+  - [Stappen](Stappen)
+- [Gebruik](Gebruik)
+  - [Basisfuncties](Basisfuncties)
+  - [Gevorderde functies](Gevorderde-functies)
+- [API Documentatie](API-Documentatie)
+  - [Authenticatie](Authenticatie)
+  - [Eindpunten](Eindpunten)
+    - [Gebruikers](Eindpunten-Gebruikers)
+    - [Producten](Eindpunten-Producten)
