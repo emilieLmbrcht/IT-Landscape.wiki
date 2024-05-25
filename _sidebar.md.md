@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>Docker</summary>
 
 * [Inleiding tot Docker](docker)
