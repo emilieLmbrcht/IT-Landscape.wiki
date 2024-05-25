@@ -1,5 +1,5 @@
 ### IT-Landscape - Emilie Lambrecht
-[Home](Home)
-> [Docker](Docker)
-- [Inleiding tot Docker](Inleiding tot Docker)
-- Installatie-instructies
+## [Home](Home)
+> ## [Docker](Docker)
+### [Inleiding tot Docker](Inleiding tot Docker)
+### Installatie-instructies
