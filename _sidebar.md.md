@@ -3,7 +3,6 @@
 
 * [Inhoudsopgave](home#Inhoudsopgave)
 * [Inleiding tot Docker](docker)
-
 * Installatie-instructies
 * Basiscommando's
 * Dockerfile
