@@ -1,7 +1,7 @@
 ### IT-Landscape - Emilie Lambrecht
 ### [Home](Home)
 
-### [Docker](Docker)
+### 1. Docker
   - [Inleiding tot Docker](Docker-Inleiding-tot-Docker)
 
 ### [Inleiding tot Docker](Inleiding tot Docker)
