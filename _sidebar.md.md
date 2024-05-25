@@ -1,7 +1,7 @@
 <details>
 <summary>Docker</summary>
 
-* Inleiding tot Docker[]
+* [Inleiding tot Docker](/home#docker)
 * Installatie-instructies
 * Basiscommando's
 * Dockerfile
