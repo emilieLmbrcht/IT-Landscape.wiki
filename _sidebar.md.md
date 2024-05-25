@@ -1,5 +1,6 @@
 <details>
 <summary>Docker</summary>
+
 * [Inhoudsopgave](home#Inhoudsopgave)
 * [Inleiding tot Docker](docker)
 
