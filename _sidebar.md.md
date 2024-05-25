@@ -2,7 +2,7 @@
 <summary>Docker</summary>
 
 * [Inleiding tot Docker](docker)
-* [Dockerfile](home#Dockerfile)
+* [Dockerfile](home#Inhoudsopgave)
 * Installatie-instructies
 * Basiscommando's
 * Dockerfile
