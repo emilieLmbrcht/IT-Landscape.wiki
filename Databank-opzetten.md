@@ -70,4 +70,6 @@ De mongoinit.js instructie is gemapped met een specifiek bestand binnen in de co
 
 2. Nu kunnen de containers en de geassocieerde MongDB instantie met `docker-compose` worden opgestart via een shell, met het volgende command;
 
-```docker compose -f mongodb-single.yml up -d```
+```
+docker compose -f mongodb-single.yml up -d
+```
