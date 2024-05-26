@@ -827,6 +827,18 @@ Je kan je ook connecteren met de gebruiker zoals die in de mongo-init.js file st
 ```
 mongosh got_db -u "jon_snow" -p
 ```
+Je kan een test query met de databank doen met;
+
+```
+db.got_seasons_collection.find({}, { season : 1, year : 1 })
+```
+Dit geeft het volgende resultaat;
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/8cbbb726-41f3-46de-a816-835940054326)
+
+Of in VS Code met de MongoDB instantie:
+
+
+
 Als je de containers wil stoppen, doe je dat met;
 
 ```
@@ -839,7 +851,9 @@ Je hoeft geen client te installeren op je systeem, en je kan gewoon naar de mong
 
 http://localhost:8081
 
-Je kan ook met de MongoDB VS Code extension werken.
+Je kan ook met de MongoDB VS Code extension werken;
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/1da4ad8b-0553-4536-81e8-1c6dd0b90c48)
+
 
 Installeer deze extensie;
 
