@@ -1,18 +1,18 @@
 # Portfolio website bouwen met WordPress
-### Ga naar plugins
+### Ga naar plugins op de admin pagina;
 <img width="116" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/73e7ac3a-27d4-498b-aefd-a4c177b44ebf">
 
-### Installeer plugin Starter Templates
+### Installeer de plugin Starter Templates
 Deze plugin heeft voorgemaakte templates als basis voor je website
 
 <img width="433" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/88811656-5f35-47cb-8a0f-9368d8b41c14">
 
-### Installeer plugin Elementor
+### Installeer ook de plugin Elementor
 Deze plugin dient voor het bouwen van websites
 
 <img width="433" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/ee0d6250-ebcd-4b48-8918-c28a35f8a018">
 
-### Vervolgens ga naar Apperance > Starter Templates
+### Vervolgens ga je naar Appearance > Starter Templates
 
 <img width="247" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/cea5ced8-bd85-4c60-9fce-39dc3bc23206">
 
