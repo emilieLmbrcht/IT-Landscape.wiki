@@ -4,7 +4,7 @@
 WordPress is een **content management systeem** (CMS). En om het iets langer, maar simpeler te zeggen: WordPress is een programma waarmee je een website, blog of webshop kunt bouwen en onderhouden. WordPress is gratis, enorm populair en redelijk makkelijk om te leren.
 
 ## Wat is WordPress precies?
-WordPress is het populairste systeem om een website mee te maken en beheren. 43% van alle websites gebruikt WordPress. Dat is 17x zo populair als de nummer 2 website-maker, Wix.
+WordPress is het populairste systeem om een website mee te maken en beheren. 43% van alle websites gebruikt WordPress.
 
 ## Waarom WordPress gebruiken?
 * WordPress is gratis
