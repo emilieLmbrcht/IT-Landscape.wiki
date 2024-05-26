@@ -1,5 +1,5 @@
 # Portfolio website bouwen met WordPress
-### Ga naar plugins op de admin pagina;
+### Ga naar plugins op de admin dashboard;
 <img width="116" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/73e7ac3a-27d4-498b-aefd-a4c177b44ebf">
 
 ### Installeer de plugin Starter Templates
