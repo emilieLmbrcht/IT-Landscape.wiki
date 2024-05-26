@@ -2,7 +2,7 @@
 
 ## VS Code
 * Open Visual Studio Code
-* Kopieer de file naar Visual Studio Code
+* Kopieer de file naar Visual Studio Code en noem deze docker-compose.yml
 <img width="575" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/4806a7c3-0927-4fa0-aaeb-a0bdae804bb7">
 
 * Vervolgens gebruik je het volgende commando in PowerShell:
