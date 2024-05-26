@@ -66,7 +66,8 @@ networks:
     name: mongo-network
 ```
 Twee services worden gedefinieerd in de bovenstaande yml file. Een netwerk en 2 volumes worden gedefinieerd; dit is niet strict noodzakelijk maar wel een goede gewoonte. 
-De mongoinit.js instructie is gemapped met een specifiek bestand binnen in de container. De `:ro` instructie betekent dat het volume readonly is. Deze file maakt een databank aan, een user met read/write permissies en voegt reeds een testcollectie aan de databank toe. 
+
+De mongo-init.js instructie is gemapped met een specifiek bestand binnen in de container. De `:ro` instructie betekent dat het volume readonly is. Deze file maakt een databank aan, een user met read/write permissies en voegt reeds een testcollectie aan de databank toe.
 
 2. Nu kunnen de containers en de geassocieerde MongDB instantie met `docker-compose` worden opgestart via een shell, met het volgende command;
 
@@ -74,4 +75,22 @@ De mongoinit.js instructie is gemapped met een specifiek bestand binnen in de co
 docker compose -f mongodb-single.yml up -d
 ```
 Je zal in de command prompt het volgende scherm zien;
+
 <img width="875" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/827db353-91b3-4e33-8202-285c7740431c">
+
+Je zal nu in Docker Desktop de 2 containers zien draaien. Door een terminal in de MongoDB container te openen, kan je het volgende shell command uitvoeren om te zien of MongoDB werkt (hier maak je gebruik van de MongoDB shell die ingebouwd is);
+
+```
+mongosh -port 27017 -authenticationDatabase "admin" -u "root" -p
+```
+
+<img width="786" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/254b8fbb-1eae-4287-a29a-f4ab5e18c7d7">
+
+Je kan je ook connecteren met de gebruiker zoals die in de mongo-init.js file staat;
+
+```
+mongosh got_db -u "jon_snow" -p
+```
+
+
+
