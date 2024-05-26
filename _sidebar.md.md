@@ -13,9 +13,9 @@
 <details>
 <summary>CMS</summary>
 
-* Inleiding tot CMS
-* Opstart-instructies
-* Jouw cv pagina
+* [Inleiding tot CMS](Inleiding-tot-CMS)
+* [Opstart-instructies](Opstart-instructies)
+* [Mijn cv pagina](Mijn-cv-pagina)
 
 </details>
 
