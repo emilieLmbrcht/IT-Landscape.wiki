@@ -17,9 +17,9 @@ WordPress is het populairste systeem om een website mee te maken en beheren. 43%
 
 ## Hoe bouw je een WordPress website?
 Het opzetten van een WordPress website is vrij eenvoudig.
-1. Je koopt een [WordPress hostingpakket bij xel](https://www.xel.nl/wordpress-hosting/),
-2. je [kiest op de volgende pagina een eigen domeinnaam](https://www.xel.nl/academy/domeinnaam-bedenken-vrij/)
-3. en je krijgt daarna automatisch de inloggegevens van jouw website.
+1. Je koopt een WordPress hostingpakket bij een provider,
+2. je kiest een eigen domeinnaam
+3. en je krijgt daarna de inloggegevens van jouw website.
 
 Je hebt dan al een simpele en werkende website die je aan kunt passen. Daarna is het een kwestie van die website vullen, het design aanpassen en functies installeren.
 
