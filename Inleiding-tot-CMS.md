@@ -57,7 +57,7 @@ Terwijl de bewerkingservaring in WordPress jarenlang draaide om de â€˜klassiekeâ
 
 Een van de eerste dingen waarmee elke webontwikkelaar zich vertrouwd moet maken als hij met een nieuw CMS werkt, is de codeertaal(en) waarin het is geschreven. 
 
-WordPress is bijvoorbeeld voornamelijk geschreven in [PHP](https://www.php.net/), een programmeertaal die is ontworpen voor internet. Het maakt ook gebruik van een [MySQL-](https://www.mysql.com/) database om gegevens op te slaan en op te halen, en het gebruikt [JavaScrip](https://www.javascript.com/) voor bepaalde front-end-functionaliteit. [HTML](https://wpengine.com/resources/wordpress-html/) en [CSS](https://www.w3schools.com/css/) worden ook gebruikt bij de ontwikkeling van WordPress-websites.
+WordPress is bijvoorbeeld voornamelijk geschreven in [PHP](https://www.php.net/), een programmeertaal die is ontworpen voor internet. Het maakt ook gebruik van een [MySQL-](https://www.mysql.com/) database om gegevens op te slaan en op te halen, en het gebruikt [JavaScript](https://www.javascript.com/) voor bepaalde front-end-functionaliteit. [HTML](https://wpengine.com/resources/wordpress-html/) en [CSS](https://www.w3schools.com/css/) worden ook gebruikt bij de ontwikkeling van WordPress-websites.
 
 
 
