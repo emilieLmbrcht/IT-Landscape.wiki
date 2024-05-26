@@ -841,5 +841,11 @@ Daarna kan je connecteren met de databank via de
 
 ![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/da9fa891-9bc6-4afb-a3a1-9762a9f20f5a)
 
+En daarna kan je verder de databank verkennen:
 
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/0caf11f1-31b4-43d6-8824-78aff386ac26)
 
+### Bron
+
+Het voorbeeld dat ik gebruikt heb voor deze tutorial is gebaseerd op deze pagina:
+https://medium.com/norsys-octogone/a-local-environment-for-mongodb-with-docker-compose-ba52445b93ed
