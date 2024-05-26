@@ -19,9 +19,7 @@ Open de admin pagina van wordpress nu op http://localhost:8080
 
 Vanaf hier kan verder gegaan worden met het aanmaken van accounts en configuratie van het systeem.
 
-## Ik heb voor het opstarten van mijn WordPress via Docker een YouTube tutorial gevolgd.
+## Bronnen
 
-[![Watch the video](https://img.youtube.com/vi/gEceSAJI_3s/0.jpg)](https://youtu.be/gEceSAJI_3s)
-
-## Andere bron
-https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
+* [![Watch the video](https://img.youtube.com/vi/gEceSAJI_3s/0.jpg)](https://youtu.be/gEceSAJI_3s)
+* https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
