@@ -16,6 +16,7 @@ Nu gaan beide containers opgestart zijn. Dit kan gecontroleerd worden met
 ## WordPress is geïnstalleerd
 
 Open de admin pagina van wordpress nu op http://localhost:8080
+
 Vanaf hier kan verder gegaan worden met het aanmaken van accounts en configuratie van het systeem.
 
 ## Ik heb voor het opstarten van mijn WordPress via Docker een YouTube tutorial gevolgd.
