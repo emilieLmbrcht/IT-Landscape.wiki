@@ -65,7 +65,7 @@ networks:
     driver: bridge
     name: mongo-network
 ```
-De .env file ziet er als volgt uit
+De .env file ziet er als volgt uit:
 ```
 # MongoDB Environment
 MONGO_INITDB_ROOT_USERNAME=root
