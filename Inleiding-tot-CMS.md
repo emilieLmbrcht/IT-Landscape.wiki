@@ -28,26 +28,26 @@ Je hebt dan al een simpele en werkende website die je aan kunt passen. Daarna is
 Als je eenmaal een WordPress-site hebt, zijn er een paar basisprincipes waarmee je vertrouwd moet raken voordat je er dieper in duikt. 
 
 ## Het beheerdersdashboard
-Het WordPress-beheerdersdashboard (of gewoon ‘dashboard’) is het configuratiescherm voor uw WordPress-site. U krijgt toegang tot het dashboard van uw site door u aan te melden bij uw site met een unieke gebruikersnaam en wachtwoord. 
+Het WordPress-beheerdersdashboard (of gewoon ‘dashboard’) is het configuratiescherm voor uw WordPress-site. Je krijgt toegang tot het dashboard van jouw site door je aan te melden bij uw site met een unieke gebruikersnaam en wachtwoord. 
 
 <img src="https://lh3.googleusercontent.com/huFmRtDJ0tYLp37c0-ZZnz6V3qZhilFQbOrUM5mWYF7mAFLoiTvCsl07XZKyiK3vesh-0AGKF1ygQYo2zuRbHYF4VnRMMvn-n75OurKX02QZSMvnIKQExh_yuz9q_cdQ_X5d82ZydltQUqUI_Y1wonxdKHljaKLpiP8DwOn42cl7X6oKKuFrpAhq-qfKxw" width="550">
 
-Nadat u bent ingelogd, kunt u inhoud maken en publiceren, gebruikers beheren en uw site aanpassen, allemaal vanuit tabbladen in het dashboard.  
+Nadat je bent ingelogd, kunt jouw inhoud maken en publiceren, gebruikers beheren en jouw site aanpassen, allemaal vanuit tabbladen in het dashboard.  
 
 ## Thema's
-WordPress-thema’s zijn sjablonen die het uiterlijk van uw site bepalen. U kunt kiezen uit een uitgebreide bibliotheek met [gratis](https://wordpress.org/themes) en [premium](https://wpengine.com/themes/) thema's om het thema te vinden dat het beste bij uw behoeften past.
+WordPress-thema’s zijn sjablonen die het uiterlijk van uw site bepalen. Je kan kiezen uit een uitgebreide bibliotheek met [gratis](https://wordpress.org/themes) en [premium](https://wpengine.com/themes/) thema's om het thema te vinden dat het beste bij jouw behoeften past.
 
 ## Plug-ins
 
-WordPress-plug-ins zijn kleine stukjes software die u op uw site kunt installeren om nieuwe functies en functionaliteit toe te voegen. Met meer dan 60.000 gratis plug-ins in de [WordPress Plugin Repository](https://wordpress.org/plugins/) en een grote verscheidenheid aan beschikbare [premium plug-ins](https://wpengine.com/resources/ebook-ultimate-guide-wordpress-plugins/) , kun je plug-ins vinden voor vrijwel elk type functionaliteit dat je aan je site wilt toevoegen
+WordPress-plug-ins zijn kleine stukjes software die je op jouw site kunt installeren om nieuwe functies en functionaliteit toe te voegen. Met meer dan 60.000 gratis plug-ins in de [WordPress Plugin Repository](https://wordpress.org/plugins/) en een grote verscheidenheid aan beschikbare [premium plug-ins](https://wpengine.com/resources/ebook-ultimate-guide-wordpress-plugins/), kun je plug-ins vinden voor vrijwel elk type functionaliteit dat je aan je site wilt toevoegen
 
 ## Pagina's
 
-Dit zijn statische pagina's die u voor uw WordPress-site maakt, zoals een 'Over'- of 'Contact'-pagina, en die kunnen dienen als ankerpunten voor andere stukjes inhoud op uw site. In tegenstelling tot berichten (hieronder) worden pagina's niet in omgekeerde chronologische volgorde weergegeven op het tabblad 'Pagina's' (via het dashboard). 
+Dit zijn statische pagina's die je voor jouw WordPress-site maakt, zoals een 'Over'- of 'Contact'-pagina, en die kunnen dienen als ankerpunten voor andere stukjes inhoud op jouw site. In tegenstelling tot berichten (hieronder) worden pagina's niet in omgekeerde chronologische volgorde weergegeven op het tabblad 'Pagina's' (via het dashboard). 
 
 ## Berichten
 
-Dit zijn de berichten of artikelen die u op uw site publiceert. Ze worden meestal in omgekeerde chronologische volgorde (de nieuwste eerst) weergegeven op de startpagina van uw site en kunnen inhoud bieden die andere statische pagina's op uw site vult.
+Dit zijn de berichten of artikelen die je op jouw site publiceert. Ze worden meestal in omgekeerde chronologische volgorde (de nieuwste eerst) weergegeven op de startpagina van jouw site en kunnen inhoud bieden die andere statische pagina's op jouw site vult.
 
 ## Blokken
 
@@ -57,7 +57,7 @@ Terwijl de bewerkingservaring in WordPress jarenlang draaide om de ‘klassieke�
 
 Een van de eerste dingen waarmee elke webontwikkelaar zich vertrouwd moet maken als hij met een nieuw CMS werkt, is de codeertaal(en) waarin het is geschreven. 
 
-WordPress is bijvoorbeeld voornamelijk geschreven in [PHP](https://www.php.net/) , een programmeertaal die is ontworpen voor internet. Het maakt ook gebruik van een [MySQL-](https://www.mysql.com/) database om gegevens op te slaan en op te halen, en het gebruikt [JavaScrip](https://www.javascript.com/) voor bepaalde front-end-functionaliteit. [HTML](https://wpengine.com/resources/wordpress-html/) en [CSS](https://www.w3schools.com/css/) worden ook gebruikt bij de ontwikkeling van WordPress-websites.
+WordPress is bijvoorbeeld voornamelijk geschreven in [PHP](https://www.php.net/), een programmeertaal die is ontworpen voor internet. Het maakt ook gebruik van een [MySQL-](https://www.mysql.com/) database om gegevens op te slaan en op te halen, en het gebruikt [JavaScrip](https://www.javascript.com/) voor bepaalde front-end-functionaliteit. [HTML](https://wpengine.com/resources/wordpress-html/) en [CSS](https://www.w3schools.com/css/) worden ook gebruikt bij de ontwikkeling van WordPress-websites.
 
 
 
