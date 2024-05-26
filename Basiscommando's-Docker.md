@@ -154,6 +154,6 @@ Statistieken over resourcegebruik bekijken
     docker container stats
 
 
+## Meerdere commando's: 
 
-
-Meerdere commando's: [Docker](https://docs.docker.com/reference/cli/docker/)
+[Docker](https://docs.docker.com/reference/cli/docker/)
