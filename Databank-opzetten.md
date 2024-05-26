@@ -73,3 +73,5 @@ De mongoinit.js instructie is gemapped met een specifiek bestand binnen in de co
 ```
 docker compose -f mongodb-single.yml up -d
 ```
+Je zal in de command prompt het volgende scherm zien;
+<img width="875" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/827db353-91b3-4e33-8202-285c7740431c">
