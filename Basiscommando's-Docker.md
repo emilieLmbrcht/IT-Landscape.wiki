@@ -1,32 +1,159 @@
 # Basiscommando's
-    docker run
-Dit commando wordt gebruikt om een nieuwe Docker-container te starten vanaf een image.
+
+## Algemene commando's
+
+Start de docker-daemon
+
+    docker -d
+
+***
+
+Krijg hulp met Docker. Kan ook -help gebruiken voor alle subopdrachten
+
+    docker --help
+
+***
+
+Systeembrede informatie weergeven
+
+    docker info
+
+
+## Images
+
+Een image bouwen van een Dockerfile
+
+    docker build -t <image_name>
+
+
+***
+Een image bouwen van een Dockerfile zonder de cache
+
+    docker build -t <image_name> . –no-cache
+
+***
+Lijst lokale images
+    
+    docker images
+
+
+***
+Verwijder een image
+
+    docker rmi <image_name>
+
+
+***
+Alle ongebruikte images verwijderen
+
+    docker image prune 
+
+
+***
+
+## Docker Hub
+
+Inloggen in Docker
+
+    docker login -u <username>
+
+
+***
+
+Publiceer een image naar Docker Hub
+
+    docker push <username>/<image_name>
+
+***
+
+Hub zoeken naar een image
+
+    docker search <image_name>
+
+***
+
+Een image ophalen van een Docker Hub
+
+    docker pull <image_name>
+
+***
+
+## Containers
+
+Een container maken en uitvoeren vanuit een image, met een aangepaste naam
+
+    docker run --name <container_name> <image_name>
+
+***
+
+Voer een container uit met en publiceer de poort(en) van een container naar de host
+
+    docker run -p <host_port>:<container_port> <image_name>
+
+***
+
+Een container op de achtergrond uitvoeren
+
+    docker run -d <image_name>
+
+
+***
+
+Een bestaande container starten of stoppen:
+
+    docker start|stop <container_name> (or <container-id>)
+
+
+***
+
+
+Verwijder een gestopte container:
+
+    docker rm <container_name>
+
+
+***
+
+Open een shell in een draaiende container:
+
+    docker exec -it <container_name> sh
+
+
+***
+
+De logs van een container ophalen en volgen:
+
+    docker logs -f <container_name>
+
+
+***
+
+Een draaiende container inspecteren:
+
+    docker inspect <container_name> (or <container_id>)
+
+
+***
+
+Een lijst maken van de containers die op dit moment draaien:
 
     docker ps
-Dit commando wordt gebruikt om een lijst te maken van alle draaiende Docker-containers.
 
-    docker build
-Dit commando bouwt Docker-images van een Dockerfile en een "context".
 
-    docker pull
-Dit commando haalt een image van Docker Hub.
+***
 
-    docker stop
-Dit commando stopt een draaiende container.
+Een lijst van alle docker-containers (draaiend en gestopt):
 
-    docker rm
-Dit commando verwijdert een gestopte container.
+    docker ps --all
 
-    docker images
-Dit commando wordt gebruikt om een lijst te maken van alle Docker-images die momenteel beschikbaar zijn op je systeem.
 
-    docker volume
-Een Docker volume is een onafhankelijk bestandssysteem dat volledig wordt beheerd door Docker en bestaat als een normaal bestand of map op de host, waar gegevens worden bewaard.
+***
 
-    docker exec
-Dit commando wordt gebruikt om een commando uit te voeren in een draaiende container.
+Statistieken over resourcegebruik bekijken
 
-    docker-compose
-Deze opdracht wordt gebruikt om Docker-toepassingen met meerdere containers te beheren.
+    docker container stats
+
+
+
 
 Meerdere commando's: [Docker](https://docs.docker.com/reference/cli/docker/)
