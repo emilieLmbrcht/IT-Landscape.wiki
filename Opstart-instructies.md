@@ -21,5 +21,6 @@ Vanaf hier kan verder gegaan worden met het aanmaken van accounts en configurati
 
 ## Bronnen
 
-* [![Watch the video](https://img.youtube.com/vi/gEceSAJI_3s/0.jpg)](https://youtu.be/gEceSAJI_3s)
+[![Watch the video](https://img.youtube.com/vi/gEceSAJI_3s/0.jpg)](https://youtu.be/gEceSAJI_3s)
+
 * https://www.digitalocean.com/community/tutorials/how-to-install-wordpress-with-docker-compose
