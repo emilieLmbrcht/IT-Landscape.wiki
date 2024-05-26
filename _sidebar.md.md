@@ -22,8 +22,7 @@
 <details>
 <summary>MongoDB</summary>
 
-* [Databank opzetten](Databank-opzetten)
-* [Databank beheren](Databank-beheren)
+* [Databank opzetten en beheren](Databank-opzetten-en-beheren)
 
 </details>
 
