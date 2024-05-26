@@ -837,6 +837,7 @@ Dit geeft het volgende resultaat;
 
 Of in VS Code met de MongoDB instantie:
 
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/92b7feba-a211-4241-afe8-3a3bfe0f53d0)
 
 
 Als je de containers wil stoppen, doe je dat met;
