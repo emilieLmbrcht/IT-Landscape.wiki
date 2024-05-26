@@ -9,6 +9,9 @@
 
 `docker compose up`
 
+Nu gaan beide containers opgestart zijn. Dit kan gecontroleerd worden met
+`docker ps`
+
 ## WordPress is geïnstalleerd
 Vervolgens kan je gebruik maken 
 
