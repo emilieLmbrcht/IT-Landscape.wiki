@@ -819,6 +819,27 @@ Je kan je ook connecteren met de gebruiker zoals die in de mongo-init.js file st
 ```
 mongosh got_db -u "jon_snow" -p
 ```
+Als je de containers wil stoppen, doe je dat met;
+
+```
+docker compose -f mongodb-single.yml down
+```
+
+### MongoDB nu bereiken met mongo-express of met de Visual Studio Code extension
+
+Je hoeft geen client te installeren op je systeem, en je kan gewoon naar de mongo-express web-based MongoDB admin interface gaan, door de volgende link nu te klikken;
+
+http://localhost:8081
+
+Je kan ook met de MongoDB VS Code extension werken.
+
+Installeer deze extensie;
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/49699b89-c5ea-46c8-8a62-d75af12abff6)
+
+Daarna kan je connecteren met de databank via de 
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/da9fa891-9bc6-4afb-a3a1-9762a9f20f5a)
 
 
 
