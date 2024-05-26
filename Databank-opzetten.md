@@ -65,6 +65,14 @@ networks:
     driver: bridge
     name: mongo-network
 ```
+De .env file ziet er als volgt uit
+```
+# MongoDB Environment
+MONGO_INITDB_ROOT_USERNAME=root
+MONGO_INITDB_ROOT_PASSWORD=<password>
+MONGO_EXPRESS_USERNAME=admin
+MONGO_EXPRESS_PASSWORD=<password>
+```
 Twee services worden gedefinieerd in de bovenstaande yml file. Een netwerk en 2 volumes worden gedefinieerd; dit is niet strict noodzakelijk maar wel een goede gewoonte. 
 
 De mongo-init.js instructie is gemapped met een specifiek bestand binnen in de container. De `:ro` instructie betekent dat het volume readonly is. Deze file maakt een databank aan, een user met read/write permissies en voegt reeds een testcollectie aan de databank toe.
