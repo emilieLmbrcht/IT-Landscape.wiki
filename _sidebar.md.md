@@ -29,7 +29,6 @@
 <details>
 <summary>CI/CD</summary>
 
-* Databank opzetten
-* Databank beheren
+* Da
 
 </details>
