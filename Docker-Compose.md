@@ -33,10 +33,10 @@ services:
 volumes:
     todo-mysql-data:
 ```
-
+Je kan de 2 services opgelijst zien in bovenstaande file, de Node.js app (luisterend op poort 3000) en de mysql databank.
 
 ## Docker Compose
-* Er is een `docker-compose.yml` opgenomen in de root van het project. Dit bestand zal een MongoDB en een NodeJS backend samen starten.
+* Er is een `docker-compose.yml` opgenomen in de root van het project. Dit bestand zal een mysql databank en een NodeJS backend samen starten.
 * Voer het volgende commando uit om de stack op te starten:
 
 ```
