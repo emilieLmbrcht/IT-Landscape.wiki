@@ -2,7 +2,7 @@
 
 We installeren twee applicaties die worden opgezet door een docker compose file;
 * een MongoDB instantie
-* een mongo-express app die toelaat van via een webinterface MongoDB administratie uit te voeren##
+* een mongo-express app die toelaat van via een webinterface MongoDB administratie uit te voeren
 
 We werken met een .env bestand die de systeemvariabelen zal bijhouden.
 
