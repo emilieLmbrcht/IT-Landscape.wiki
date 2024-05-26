@@ -69,7 +69,7 @@ WordPress is bijvoorbeeld voornamelijk geschreven in [PHP](https://www.php.net/)
 
 
 # Gebruikte bronnen
-https://www.xel.nl/academy/hoe-werkt-wordpress/
-https://wpengine.com/resources/wordpress-development-a-beginners-guide/#:~:text=WordPress%2C%20for%20example%2C%20is%20primarily,the%20development%20of%20WordPress%20websites.
+* https://www.xel.nl/academy/hoe-werkt-wordpress/
+* https://wpengine.com/resources/wordpress-development-a-beginners-guide/#:~:text=WordPress%2C%20for%20example%2C%20is%20primarily,the%20development%20of%20WordPress%20websites.
 
 
