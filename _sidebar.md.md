@@ -5,7 +5,7 @@
 * [Inleiding tot Docker](Inleiding-tot-Docker)
 * [Installatie-instructies](Instalatie-instructies-Docker)
 * [Basiscommando's](Basiscommando's-Docker)
-* Dockerfile
+* [Dockerfile](Dockerfile)
 * Docker Compose
 
 </details>
