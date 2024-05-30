@@ -9,6 +9,8 @@
 ### Containers
 * Een Docker-container is als een digitale lunchbox voor software. Het biedt een geïsoleerde ruimte waarin een stukje software kan draaien zonder andere programma’s te beïnvloeden. Je kunt alle benodigde code en hulpmiddelen in één pakketje stoppen en het gemakkelijk van de ene computer naar de andere verplaatsen.
 
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/ac7c2d2f-6bcc-42e1-a4c6-a8da972ca496)
+
 ### Image
 * Een Docker-image is een zelfstandig softwarepakket dat alle benodigde broncode, afhankelijkheden en tools bevat om een applicatie uit te voeren. Deze images fungeren als alleen-lezen sjablonen die de instructies bevatten voor het creëren van een container.
 
