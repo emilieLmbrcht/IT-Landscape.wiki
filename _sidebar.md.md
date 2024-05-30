@@ -29,6 +29,6 @@
 <details>
 <summary>CI/CD</summary>
 
-* Da
+* [Databank CI/CD]
 
 </details>
