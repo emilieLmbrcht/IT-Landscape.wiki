@@ -19,6 +19,31 @@
 ### Docker Hub
 * Docker Hub is een containerregister gebouwd voor ontwikkelaars en open source medewerkers om hun container images te vinden, te gebruiken en te delen.
 
+
+
+
 ## Waarom wordt Docker gebruikt?
 
-Docker is populair vanwege zijn vermogen om consistentie te bieden tussen ontwikkel-, statging- en productieomgevingen. Het gebruik van containers lost problemen op die ontstaan door variaties tussen verschillende contexten, waardoor het ontwikkelen en testen van code wordt vergemakkelijkt. Docker verbetert ook het applicatiebeheer door het schalen, verdelen en updaten van programma's te vereenvoudigen. 
+Docker wordt voornamelijk gebruikt om het tegengaan van problemen, problemen die veroorzaakt worden door een verschil tussen productieomgevingen. Daarom gebruikt men containers. Containers maken het makkelijker, licht, geïsoleerd en eenvoudig om code te ontwikkelen en te testen in een omgeving die lijkt op een live productieomgeving. 
+
+## Wat werd er gebruikt voor de komst van Docker?
+
+Voor de komst van Docker waren ontwikkelaars afhankelijk van fysieke en virtuele servers die werden beheerd met hypervisors zoals VMware of virtuele machines die werden geleverd door VirtualBox. Hoewel deze technologieën functioneel en nuttig waren, hadden ze ook beperkingen. Ze vereisten de simulatie van een complete hardwarestack en de inzet van aparte besturingssystemen voor elke toepassing, wat resulteerde in aanzienlijke vertraging en verminderde prestaties.
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/1aa10299-acbf-4292-9e88-892a1e064ba4)
+
+[Klik op link voor bron van foto](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.ufsexplorer.com%2Farticles%2Fstorage-technologies%2Fvirtual-machines-data-organization%2F&psig=AOvVaw1ECP-h-xUFm3JDFlta75V5&ust=1717175017349000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCID0ncrttYYDFQAAAAAdAAAAABAE)
+
+## Ontstaan van Docker
+
+Docker werd bedacht door Soloman Hykes in 2013. Hij was de oprichter van dotCloud (later Docker Inc.).
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/dc55b3c7-98b6-4fda-82ca-57a79678956d)
+
+[Klik op link voor bron van foto](https://www.google.com/url?sa=i&url=https%3A%2F%2Fthenewstack.io%2Fsolomon-hykes-changes-roles-docker%2F&psig=AOvVaw2SRe2l2yzt8tjwa0Ev3_0M&ust=1717174837193000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMjio_TstYYDFQAAAAAdAAAAABAK)
+
+De ontwikkeling van Docker werd geïnitieerd als een response op de nood voor een meer gestroomlijnde efficiënte manier om applicaties over verschillende omgevingen heen te deployen en te beheren. Het idee was om developers een tool in handen te geven die de uitrol van applicaties zou vereenvoudigen.
+
+
+
+
