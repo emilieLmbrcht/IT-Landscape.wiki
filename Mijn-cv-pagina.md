@@ -25,6 +25,11 @@ Dit zal het bouwen van jou cv vergemakelijken.
 
 <img width="1301" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/b8db87c5-57e0-4a7c-9436-7d508fee6bf4">
 
+<img width="1298" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/c4cc5d57-ddc8-4ea9-8f10-e8f382c5c43e">
+
+<img width="1303" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/ea2ffbae-d2d0-4bfa-979f-cefb206593bc">
+
+<img width="1307" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/deb51a7e-ce7d-4a90-ba7a-1203e11def63">
 
 
 
