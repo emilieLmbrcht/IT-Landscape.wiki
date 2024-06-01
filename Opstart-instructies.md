@@ -91,7 +91,7 @@ Je bent in WordPress
 <img width="954" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/22730310-d20f-4416-9957-a666b3d9e624">
 
 
-## Is het toch niet helemaal gelukt? Bekijk dan deze videobron
+## Is het toch niet helemaal gelukt? Bekijk dan deze video
 
 [![Watch the video](https://img.youtube.com/vi/gEceSAJI_3s/0.jpg)](https://youtu.be/gEceSAJI_3s)
 
