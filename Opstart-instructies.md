@@ -19,8 +19,20 @@ Kies een locatie ergens op je computer en maak een projectmap door gebruik te ma
 
     mkdir <projectnaam>
 
-Hier zie je hoe ik het gedaan/uitgevoerd heb:
+Hier zie je hoe ik het gedaan/uitgevoerd heb in Windows PowerShell:
 
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/9f1d2479-0048-4f2b-9b6f-5377644dec08)
+
+
+Vervolgens navigeer je naar de nieuwe map:
+
+    cd <projectnaam>
+
+## Stap 3: Maak een Docker-bestand voor YAML
+
+Nu moet je een nieuw docker-compose.yaml-bestand maken. Hiermee wordt jouw nieuwe WordPress-installatie en de benodigde MySQL-database gemaakt. Jouw bestand bevat alle informatie voor zowel WordPress als jouw database, inclusief de benodigde poorten, databases, hostnamen en wachtwoorden.
+
+Je YAML-bestand ziet er ongeveer zo uit: 
 
 
 
