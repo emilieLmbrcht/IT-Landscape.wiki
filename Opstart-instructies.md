@@ -32,24 +32,31 @@ Vervolgens navigeer je naar de nieuwe map:
 
 Nu moet je een nieuw docker-compose.yaml-bestand maken. Hiermee wordt jouw nieuwe WordPress-installatie en de benodigde MySQL-database gemaakt. Jouw bestand bevat alle informatie voor zowel WordPress als jouw database, inclusief de benodigde poorten, databases, hostnamen en wachtwoorden.
 
-Je YAML-bestand ziet er ongeveer zo uit: 
+Je YAML-file ziet er ongeveer zo uit: 
+
+<img width="575" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/4806a7c3-0927-4fa0-aaeb-a0bdae804bb7">
 
 
 
-
-## VS Code
+## Bouw het project 
 * Open Visual Studio Code
 * Kopieer de file naar Visual Studio Code en noem deze docker-compose.yml
-* De inhoud van de docker-compose.yml file;
-<img width="575" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/4806a7c3-0927-4fa0-aaeb-a0bdae804bb7">
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/0b944877-9ac4-4407-a51e-c5ba39bc87b1)
 
 * Vervolgens gebruik je het volgende commando in PowerShell:
 
 `docker compose up`
 
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/a80cce4d-3905-478d-b239-5569e504ede2)
+
+
 Nu gaan beide containers opgestart zijn. Dit kan gecontroleerd worden met
 
 `docker ps`
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/f31a1895-53a3-403b-bddd-31265ba7087e)
+
 
 ## WordPress is geïnstalleerd
 
