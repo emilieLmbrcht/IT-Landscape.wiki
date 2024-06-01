@@ -1,4 +1,50 @@
-# Portfolio website bouwen met WordPress
+# CV website bouwen met WordPress
+## Stap 1: Kies een thema om je op weg te helpen
+Je kan een thema kiezen in WordPress om je wat op weg te helpen, je kan er ook voor kiezen van scratch te bouwen.
+
+<img width="941" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/827b989f-dd31-48f6-92f3-bb54e69e05da">
+
+### Klik op "Add New Theme"
+
+<img width="958" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/e5ca77d6-1697-47f6-bdc6-ca781c6920c5">
+
+### Filter in de zoekbalk en kies een thema naar wens
+
+<img width="949" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/e868f8b5-4457-4dad-a17c-fc9be44299cd">
+
+
+### Klik op "Install" knop en daarna op "Activate"
+
+### Klik op customize 
+
+<img width="941" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/74e9cf64-1e41-4c17-b4ca-ce9d0ac1e446">
+
+### Ga naar plugins en installeer Elementor, klik daarna op "Activate"
+
+Dit zal het bouwen van jou cv vergemakelijken.
+
+<img width="1301" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/b8db87c5-57e0-4a7c-9436-7d508fee6bf4">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Ga naar plugins op de admin dashboard;
 <img width="116" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/73e7ac3a-27d4-498b-aefd-a4c177b44ebf">
 
