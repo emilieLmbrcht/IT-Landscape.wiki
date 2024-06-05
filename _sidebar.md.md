@@ -21,14 +21,14 @@
 
 <details>
 <summary>MongoDB</summary>
-
-* [Databank opzetten en beheren](Databank-opzetten-en-beheren)
+* [Inleiding-MongoDB](Inleiding-MongoDB)
+* [Databank-opzetten-en-beheren](Databank-opzetten-en-beheren)
 
 </details>
 
 <details>
 <summary>CI/CD</summary>
 
-* [Databank CI/CD](Databank CI-CD)
+* [Databank-CI/CD](Databank-CI-CD)
 
 </details>
