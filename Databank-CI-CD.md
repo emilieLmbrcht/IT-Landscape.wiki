@@ -50,6 +50,19 @@ We kunnen verifiëren dat de container draait met het `docker ps` command
 
 ![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/92d7f2c1-1b5e-4e1c-be07-f0d0c06e9bdd)
 
+# Publiceren van images naar de github repository met een CI/CD workflow
+
+Indien je nu wijzigingen lokaal aan de applicatie maakt, kunnen we een CI/CD workflow opzetten die automatisch het image zal bouwen en publiceren naar een github repository.
+
+CI staat voor Continuous Integration ga je frequent veranderingen aan je code in een shared repository mergen en automatisch de app builden en testen.
+CD staat voor Continuous Deployment waarbij de geteste en gevalideerde code afgeleverd wordt in de productiesystemen.
+De YAML file laat toe van een human-readable instructie te koppelen aan CI/CD tools zodat alles automatisch verloopt.
+Wij gebruiken GitHub Actions, die CI/CD workflows integreert met Github repositories.
+
+
+
+Hiervoor gebruiken we de `login-action`, `metadata-action`, en `build-push-action` om de Docker image te bouwen, en als de build succesvol is, om deze te pushen naar de Github Packages.
+
 
 
 
