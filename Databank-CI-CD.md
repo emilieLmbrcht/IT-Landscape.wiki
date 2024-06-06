@@ -1,3 +1,19 @@
+# Wat is CI/CD
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/5f9c7d2d-e2fb-44f7-a9d7-dc62d9570fc4)
+
+
+**CI (continuous integration)** en **CD (continuous delivery/continuous deployment)** zijn essentiële onderdelen van moderne softwareontwikkeling.
+
+Bij CI voegen ontwikkelaars regelmatig kleine wijzigingen samen met de hoofdcodelijn. Geautomatiseerde tests en builds zorgen ervoor dat deze wijzigingen betrouwbaar zijn voordat ze worden geïntegreerd. Dit maakt het mogelijk om snel en efficiënt kwaliteitsproblemen te identificeren en op te lossen.
+
+CD gaat een stap verder door de nieuwe code snel en zonder onderbreking naar de productieomgeving te brengen. Hierdoor kan software voortdurend worden bijgewerkt en verbeterd.
+
+De CI/CD-pijplijn verwijst naar de geautomatiseerde processen die deze continue integratie en levering mogelijk maken. Dit zorgt ervoor dat codewijzigingen snel en betrouwbaar van de ontwikkelaars naar de productieomgeving gaan.
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/f5d7de75-5480-4ceb-9e53-910792fb5c96)
+
+
 # Kopiëren van de app
 
 Eerst clonen we een app van github, die we later gebruiken om een CI/CD workflow te bouwen
