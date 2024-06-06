@@ -9,7 +9,7 @@ Bij CI voegen ontwikkelaars regelmatig kleine wijzigingen samen met de hoofdcode
 
 CD gaat een stap verder door de nieuwe code snel en zonder onderbreking naar de productieomgeving te brengen. Hierdoor kan software voortdurend worden bijgewerkt en verbeterd.
 
-De CI/CD-pijplijn verwijst naar de geautomatiseerde processen die deze continue integratie en levering mogelijk maken. Dit zorgt ervoor dat codewijzigingen snel en betrouwbaar van de ontwikkelaars naar de productieomgeving gaan.
+De CI/CD-pipeline verwijst naar de geautomatiseerde processen die deze continue integratie en levering mogelijk maken. Dit zorgt ervoor dat codewijzigingen snel en betrouwbaar van de ontwikkelaars naar de productieomgeving gaan.
 
 ![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/f5d7de75-5480-4ceb-9e53-910792fb5c96)
 
