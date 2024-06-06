@@ -1,6 +1,11 @@
 # MongoDB - Inleiding
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/08b9f087-29f8-468b-9075-5edc7e47d0fd)
+
 ## Wat is MongoDB?
 MongoDB is een open source NoSQL databasemanagementprogramma. NoSQL (Not only SQL) wordt gebruikt als alternatief voor traditionele relationele databases. NoSQL databases zijn erg handig voor het werken met grote sets van gedistribueerde gegevens. MongoDB is een tool waarmee documentgeoriënteerde informatie kan worden beheerd en waarmee informatie kan worden opgeslagen of opgehaald.
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/70e19f0d-be86-41ec-9ff6-c49770be3232)
 
 ## Wat is NoSQL?
 
