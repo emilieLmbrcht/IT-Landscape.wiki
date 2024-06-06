@@ -12,11 +12,16 @@ Krijg hulp met Docker. Kan ook -help gebruiken voor alle subopdrachten
 
     docker --help
 
+<img width="488" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/c6d1062c-5b7c-4108-b817-3499b4a45afa">
+
+
 ***
 
 Systeembrede informatie weergeven
 
     docker info
+
+<img width="488" alt ="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/70be8e41-54e4-4268-af1a-df45d322c80e">
 
 
 ## Images
