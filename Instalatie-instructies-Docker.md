@@ -9,7 +9,7 @@ https://www.docker.com/products/docker-desktop/
 
 ### Installeer Docker Desktop
 
-Navigeer naar je "Downloads" folder en dubbelklik op de "Docker Desktop installer.exe" file 
+#### Navigeer naar je "Downloads" folder en dubbelklik op de "Docker Desktop installer.exe" file 
 
 <img width="200" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/ff619f85-d55a-4ef6-b827-7296adef650c">
 
@@ -30,7 +30,6 @@ Voer de volgende commands uit in Command Prompt of PowerShell:
     docker--version
 
 <img width="443" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/96fa4bd0-c63e-4bf3-a49a-01d9854b03aa">
-
 
 
 
