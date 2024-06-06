@@ -22,7 +22,7 @@
 <details>
 <summary>MongoDB</summary>
 * [Inleiding-MongoDB](Inleiding-MongoDB)
-* [Databank-opzetten-en-beheren](Databank-opzetten-en-beheren)
+* [Databank-opzetten](Databank-opzetten)
 
 </details>
 
