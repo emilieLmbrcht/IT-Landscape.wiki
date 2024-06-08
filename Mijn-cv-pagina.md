@@ -29,9 +29,11 @@ Dit zal het bouwen van jou cv vergemakelijken.
 
 <img width="1303" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/ea2ffbae-d2d0-4bfa-979f-cefb206593bc">
 
+### Klik op verschillende functies in de zijbalk om jouw cv vorm te geven
+
 <img width="1307" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/deb51a7e-ce7d-4a90-ba7a-1203e11def63">
 
-### CV eindresultaat
+# CV eindresultaat
 
 <img width="1763" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/229322ad-93f2-4049-8296-5fbc2f3a21cd">
 
