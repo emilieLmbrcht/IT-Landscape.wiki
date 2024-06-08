@@ -3,13 +3,21 @@
 ## In deze wiki kom je meer te weten over de volgende topics:
 
 >  ### Docker
+
 > > ### [Inleiding tot Docker](Inleiding-tot-Docker)
 > > ### [Installatie-instructies](Instalatie-instructies-Docker)
 > > ### [Basiscommando's](Basiscommando's-Docker)
 > > ### [Dockerfile](Dockerfile)
 > > ### [Docker Compose](Docker-Compose)
 
-### CMS
+***
+
+
+> ### CMS
+
+> > ### [Inleiding tot CMS](Inleiding-tot-CMS)
+> > ### [Opstart-instructies](Opstart-instructies)
+> > ### [Mijn cv pagina](Mijn-cv-pagina)
 
 ### MongoDB
 
