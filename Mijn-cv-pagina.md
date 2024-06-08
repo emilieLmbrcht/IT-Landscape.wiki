@@ -21,7 +21,7 @@ Je kan een thema kiezen in WordPress om je wat op weg te helpen, je kan er ook v
 
 ### Ga naar plugins en installeer Elementor, klik daarna op "Activate"
 
-Dit zal het bouwen van jou cv vergemakelijken.
+Dit zal het bouwen van jouw cv vergemakelijken.
 
 <img width="1301" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/b8db87c5-57e0-4a7c-9436-7d508fee6bf4">
 
