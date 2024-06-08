@@ -33,6 +33,7 @@ Dit zal het bouwen van jou cv vergemakelijken.
 
 ### CV eindresultaat
 
+<img width="1412" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/b3cd132d-60e7-4c28-9298-235f1f19dba6">
 
 
 
