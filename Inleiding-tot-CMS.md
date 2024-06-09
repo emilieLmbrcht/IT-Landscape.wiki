@@ -7,13 +7,26 @@ WordPress is een **content management systeem** (CMS). En om het iets langer, ma
 WordPress is het populairste systeem om een website mee te maken en beheren. 43% van alle websites gebruikt WordPress.
 
 ## Waarom WordPress gebruiken?
-* WordPress is gratis
-* WordPress is vrij gebruiksvriendelijk
-* Er zijn duizenden gratis en betaalde designs waar je uit kunt kiezen
-* Die designs kun je vervolgens naar wens aanpassen
-* Voor bijna elk stukje functionaliteit op een website bestaat er een plugin die je gratis kunt installeren
-* WordPress is zoekmachine vriendelijk
-* Hulp en flexibiliteit, want bijna elke designer, webhost, webdeveloper, schrijver en marketeer heeft ruime ervaring met WordPress
+
+<img width="50">![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/5b93742d-06ed-494d-b44c-698cbb01ce51)</img>
+
+### Je hebt geen code kennis nodig
+* WordPress biedt een overvloed aan sjablonen. Je kan een ontwerp of thema zoeken waar jij tevreden mee bent en aanpassen met plugins in plaats van code.
+
+### De basisversie is gratis
+* WordPress heeft zowel gratis als premium versies. De gratis versie is voldoende om te beginnen met een content management systeem. 
+* Het belangrijkste voordeel van het gebruik van de gratis versie van WordPress is dat je zonder enige verplichting kunt analyseren of het het juiste platform voor je is of niet. 
+
+### WordPress is gebruiksvriendelijk
+* Of je nu je eerste website lanceert of niet genoeg tijd hebt om het platform te leren kennen, WordPress is de juiste keuze. Natuurlijk zijn er veel dingen te leren in WordPress, maar omdat je een CMS lanceert, kun je binnen een paar minuten aan de slag. 
+* Als je nieuw bent in WordPress kan je ter ondersteuning hulp raadplegen via online artikels of YouTube tutorials die je aan de slag helpen.
+
+### SEO vriendelijk 
+
+Hoe goed de inhoud van je website ook is, als hij niet bovenaan de resultatenpagina van zoekmachines (SERP's) staat, zul je niet genoeg binnenkomend verkeer ontvangen. 
+
+SEO (zoekmachine optimalisatie) is dus iets dat je nodig hebt vanaf het begin van je site. WordPress maakt dit gemakkelijk met zijn ingebouwde tools die je helpen bepalen hoe SEO-vriendelijk je inhoud is. 
+
 
 ## Hoe bouw je een WordPress website?
 Het opzetten van een WordPress website is vrij eenvoudig.
