@@ -8,6 +8,9 @@ Zoals eerder besproken, kan er geconnecteerd worden met de docker database op 2 
 
 ```mongosh got_db -u "jon_snow" -p```
 
+en het bevragen van de databank
+```db.got_seasons_collection.find({}, { season : 1, year : 1 })```
+
 2. via het gebruik van een Visual Studio Code plugin "MongoDB", die toelaat via "point and click" de inhoud van de collecties te navigeren;
 
 <img width="956" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/25b531fb-e154-4ad0-83d5-12bef76ee45f">
