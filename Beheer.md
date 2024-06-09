@@ -17,5 +17,35 @@ en het bevragen van de databank
 
 ## Gelijktijdig connecteren met MongoDB via meerdere connecties
 
-Je kan via ```[db.useDb()](https://www.mongodb.com/developer/products/atlas/multiple-mongodb-connections-in-a-single-application/)``` een nieuwe database connectie-object openen binnen dezelfde "connectiepool". Het is ook mogelijk verschillende connecties tegelijk te openen om een applicatie op te schalen naar het gebruik door heel veel gebruikers.
+Je kan via [db.useDb()](https://www.mongodb.com/developer/products/atlas/multiple-mongodb-connections-in-a-single-application/) een nieuwe database connectie-object openen binnen dezelfde "connectiepool". Het is ook mogelijk verschillende connectie-pools tegelijk te openen om een applicatie op te schalen naar het gebruik door heel veel gebruikers, of om binnen een applicatie 2 verschillende databankschema's te gebruiken.
+
+## Usernaam en paswoordcombinatie
+
+De combinatie van de usernaam en paswoord geeft een gebruiker toegang tot bepaalde tabellen en databanken.
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/25230cfd-cf07-46a5-8828-281226be8453)
+
+## Nieuwe usernaam toevoegen
+
+We voegen een nieuwe user met bepaalde permissies toe aan onze MongoDb databank als root user met de volgende instructie;
+
+```
+db.createUser(
+    {
+      user: "reportsUser",
+      pwd: "test",
+      roles: [
+         { role: "read", db: "got_db" },
+      ]
+    }
+)
+```
+Resultaat;
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/fd9ef75e-e6bb-481e-a267-f8ccd1bfa261)
+
+<img width="932" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/3cb7b535-60a6-4ffd-af4b-57708146f247">
+
+
+
+
 
