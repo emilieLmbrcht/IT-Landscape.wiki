@@ -17,5 +17,5 @@ en het bevragen van de databank
 
 ## Gelijktijdig connecteren met MongoDB via meerdere connecties
 
-Je kan via ```db.useDb()``` een nieuwe database connectie-object openen binnen dezelfde "connectiepool". Het is ook mogelijk verschillende connecties tegelijk te openen om een applicatie op te schalen naar het gebruik door heel veel gebruikers.
+Je kan via ```[db.useDb()](https://www.mongodb.com/developer/products/atlas/multiple-mongodb-connections-in-a-single-application/)``` een nieuwe database connectie-object openen binnen dezelfde "connectiepool". Het is ook mogelijk verschillende connecties tegelijk te openen om een applicatie op te schalen naar het gebruik door heel veel gebruikers.
 
