@@ -14,3 +14,8 @@ en het bevragen van de databank
 2. via het gebruik van een Visual Studio Code plugin "MongoDB", die toelaat via "point and click" de inhoud van de collecties te navigeren;
 
 <img width="956" alt="image" src="https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/25b531fb-e154-4ad0-83d5-12bef76ee45f">
+
+## Gelijktijdig connecteren met MongoDB via meerdere connecties
+
+Je kan via ```[db.useDb()](https://mongoosejs.com/docs/api/connection.html#Connection.prototype.useDb())``` een nieuwe database connectie-object openen binnen dezelfde "connectiepool". Het is ook mogelijk verschillende connecties tegelijk te openen om een applicatie op te schalen naar het gebruik door heel veel gebruikers.
+
