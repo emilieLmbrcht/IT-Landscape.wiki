@@ -49,6 +49,15 @@ Resultaat;
 
 ## Backups
 
+Er zijn diverse mogelijkheden om een backup van de MongoDB databank te bekomen;
+1. De databankfiles zelf kopiëren;
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/18da8883-fd7f-4adf-9821-f91a83d3a301)
+
+2. Backup met mongodump
+
+MongoDB kan met het mongodump command BSON files maken die in combinatie met het mongorestore command terug in een andere databank kunnen geladen worden.
+
 
 
 
