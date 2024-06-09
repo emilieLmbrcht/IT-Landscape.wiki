@@ -54,7 +54,7 @@ Er zijn diverse mogelijkheden om een backup van de MongoDB databank te bekomen;
 
 ![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/18da8883-fd7f-4adf-9821-f91a83d3a301)
 
-### 2. Backup met mongodump
+### 2. Backup met mongodump en herstellen naar een andere databank met mongorestore
 
 MongoDB kan met het mongodump command BSON files maken die in combinatie met het mongorestore command terug in een andere databank kunnen geladen worden.
 
