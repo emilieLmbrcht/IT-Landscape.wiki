@@ -157,6 +157,9 @@ Een lijst van alle docker-containers (draaiend en gestopt):
 Statistieken over resourcegebruik bekijken
 
     docker container stats
+## Docker Cheatsheet
+
+![image](https://github.com/emilieLmbrcht/IT-Landscape/assets/160499164/21dc353c-4e6e-4342-a404-9d53408aa976)
 
 
 ## Meerdere commando's: 
